@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"simulator","runtimeExecutable":"sh","runtimeArgs":["sim/run.sh"],"port":18080}]}
